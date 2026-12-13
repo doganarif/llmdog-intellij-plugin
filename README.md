@@ -1,3 +1,5 @@
+![LLMDog for IntelliJ — Turn selected files into Markdown](.github/cover.png)
+
 # LLMDog - IntelliJ Plugin
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
